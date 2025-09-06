@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - EDGARDO</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0d1117;
+      color: #f5f5f5;
+    }
+    header {
+      background: #161b22;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #58a6ff;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #aaa;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #58a6ff;
+      border-bottom: 2px solid #58a6ff;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #21262d;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #161b22;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #58a6ff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EDGARDO</h1>
+    <p>Desarrollador Web </p>
+  </header>
+
+  <section>
+    <h2>Sobre mí</h2>
+    <p>
+      ¡Hola! Soy un programador apasionado por la tecnología y la innovación. 
+      Me dedico a crear soluciones digitales modernas, rápidas y escalables. 
+      Apenas voy aprendiendo pero prometo mejorara para ser el mejor
+    </p>
+  </section>
+
+  <section>
+    <h2>Habilidades</h2>
+    <div class="skills">
+      <div class="card">💻 HTML, CSS, JavaScript</div>
+      <div class="card">⚙️ PHP & MySQL</div>
+      <div class="card">📱 Aplicaciones móviles</div> 
+    </div>
+  </section>
+
+  <section>
+    <h2>Proyectos</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>🚀 Sistema de Ventas</h3>
+        <p>Aplicación web para gestión de ventas con reportes y base de datos en MySQL.</p>
+      </div>
+      <div class="card">
+        <h3>🌍 Portafolio Web</h3>
+        <p>Diseño moderno y responsivo para mostrar proyectos profesionales.</p>
+      </div>
+      <div class="card">
+        <h3>📱 App Móvil</h3>
+        <p>Aplicación multiplataforma con integración de API y notificaciones push.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>📩 Contáctame:</p>
+    <a href="mailto:tucorreo@gmail.com">edgardios@gmail.com</a> |
+  </footer>
+
+</body>
+</html>
